@@ -26,7 +26,7 @@ BODY = """<section class="ph ph-plain">
       <li><a href="/classicalmusicforeveryone/programmes.html"><span class="kicker">English</span><span class="sr-only">: </span><b>Programmes</b><span class="sr-only">, </span>
         <span>The five programmes and how to start.</span></a></li>
       <li><a href="/classicalmusicforeveryone/get-involved.html"><span class="kicker">English</span><span class="sr-only">: </span><b>Get involved</b><span class="sr-only">, </span>
-        <span>Join a programme, bring a concert to your place, register interest as a musician or artist, or join the founding board.</span></a></li>
+        <span>Join a programme, bring a concert to your place, register interest as a musician or artist, or join the board in 2027.</span></a></li>
       <li><a href="/classicalmusicforeveryone/contact.html"><span class="kicker">English</span><span class="sr-only">: </span><b>Contact</b><span class="sr-only">, </span>
         <span>We reply as soon as we can.</span></a></li>
       <li lang="ko"><a href="/classicalmusicforeveryone/ko/"><span class="kicker">한국어</span><span class="sr-only">: </span><b>홈</b><span class="sr-only">, </span>
@@ -34,7 +34,7 @@ BODY = """<section class="ph ph-plain">
       <li lang="ko"><a href="/classicalmusicforeveryone/ko/programmes.html"><span class="kicker">한국어</span><span class="sr-only">: </span><b>프로그램</b><span class="sr-only">, </span>
         <span>다섯 프로그램과 시작하는 방법.</span></a></li>
       <li lang="ko"><a href="/classicalmusicforeveryone/ko/get-involved.html"><span class="kicker">한국어</span><span class="sr-only">: </span><b>함께하기</b><span class="sr-only">, </span>
-        <span>프로그램 참여, 음악회 초청, 함께 연주하기, 창립 이사회.</span></a></li>
+        <span>프로그램 참여, 음악회 초청, 함께 연주하기, 2027년 이사회.</span></a></li>
       <li lang="ko"><a href="/classicalmusicforeveryone/ko/contact.html"><span class="kicker">한국어</span><span class="sr-only">: </span><b>문의</b><span class="sr-only">, </span>
         <span>최대한 빠르게 답장해 드리겠습니다.</span></a></li>
     </ul>

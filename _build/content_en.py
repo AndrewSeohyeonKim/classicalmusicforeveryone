@@ -58,9 +58,9 @@ INVITE_FIELDS = ["Organisation and town",
                  "Contact name and phone number"]
 MAIL_INVITE = _mail("Concert invitation", _fields(INVITE_FIELDS))
 _MAIL_INVITE = MAIL_INVITE
-_MAIL_BOARD = _mail("Founding board: Classical Music for Everyone",
-                    "The role that interests me (chair, treasurer, secretary, safeguarding and care, "
-                    "community): \r\nA few lines about me: \r\n")
+_MAIL_BOARD = _mail("The board: Classical Music for Everyone",
+                    "The 2027 seat that interests me (safeguarding and care, community): "
+                    "\r\nA few lines about me: \r\n")
 
 # Working with us (22 Oct 2026): a company, practical help, and the host of a recorder class
 _MAIL_CO = _mail("Working with a company: Classical Music for Everyone",
@@ -473,8 +473,8 @@ HOME = dict(
         # register interest (parts.door_pair)
         others=[("get-involved.html#play", "Artists", "Register your interest",
                  "Musicians and artists from any field, any time."),
-                ("get-involved.html#board", "Volunteers", "Join the founding board",
-                 "First members of an independent board.")],
+                ("get-involved.html#board", "Volunteers", "Join the board in 2027",
+                 "Two seats open: safeguarding and care, and community.")],
     ),
     # kit 27 ①, the opening of the one-page case, set in three parts so the
     # answer stands out; Ireland rather than Dublin (Andrew, 1 Oct 2026). It
@@ -604,8 +604,7 @@ ABOUT_T = dict(
         cap=("Clarinet", "Chapel, Tallaght University Hospital · August 2026 · photo: Tallaght University Hospital"),
         label="The founder",
         name='<span class="nm">Andrew Seohyeon Kim</span>',
-        # the canon's contact line: "Founder and Artistic Director" (v2.0 §1)
-        role="Founder and Artistic Director",
+        role="Founder",
         line="A clarinettist and organist, in Dublin since 2022.",
         # request 20 (canon v2.0 0-4 no. 5 and the Strategy 2027-2030): his two parishes as Music Director;
         # the pilot as the Strategy cites his dissertation (nine sisters enrolled, so not "all seven")
@@ -647,9 +646,10 @@ ABOUT_T = dict(
         h2="Who decides, and what we promise.",
         # kit 27: the status sentence, exactly as written
         lead=STATUS,
-        links=[("get-involved.html#board", "Join the founding board"),
+        links=[("get-involved.html#board", "About the board"),
                ("contact.html#privacy", "How we handle your details")],
-        # canon v2.0 0-4 no. 8: three founding directors (chair, treasurer, secretary), five in 2027
+        # canon v2.2 0-5 no. 2: three founding directors have agreed to serve, five in 2027; no chair,
+        # treasurer or secretary titles (the board chooses its chair at its first meeting, January 2027)
         items=[("Who decides.",
                 "An independent, unpaid board: three founding directors, then five in 2027."),
                ("Money.",
@@ -667,8 +667,7 @@ ABOUT_T = dict(
                 "The members are the directors, one vote each. Directors are unpaid and give two to four hours "
                 "a month."),
                ("The founder.",
-                "Our Founder and Artistic Director leads the programmes and brings plans and reports to every "
-                "board meeting."),
+                "Our founder prepares the programmes, plans and reports, and the board decides and signs."),
                ("An advisory council.",
                 "Six people with music, care and community experience, meeting twice a year. A seat for a "
                 "participant is our goal for 2030."),
@@ -700,18 +699,19 @@ ABOUT_T = dict(
     ),
     # Our plan (request 20, canon v2.0 0-4 nos. 7, 9 and 13; the Strategy 2027-2030's roadmap): the four
     # stages by their names, one station on each line of the page (styles.css .steps-4). The company in
-    # November-December 2026, the board three then five (How we are run), charitable status applied for in
-    # 2027, a first paid post from September 2027 only if agreements and grants cover it. "Across Ireland"
+    # December 2026, the board three then five (How we are run), charity registration applied for early in
+    # 2027 once the company number and bank account are in place, a first paid post in autumn 2027 at the
+    # earliest, only if signed agreements and grants cover it (canon v2.2 0-5 nos. 4, 5 and 8). "Across Ireland"
     # is the 2030 stage's name and is said as a target (readability.PERMITTED). No amounts: the budget
     # totals are in the Strategy, the site keeps the work. The six goals are folded under the stages.
     plan=dict(
         label="Our plan",
         h2="A foundation year, then three years of growth.",
-        # one line on a laptop (R10: "Our company is to be formed / in November–December 2026." folded)
-        lead="We form the company in November&ndash;December 2026.",
+        # canon v2.2 0-5 nos. 4 and 11: the company in December 2026
+        lead="The company is to be formed in December 2026.",
         steps=[("2027 · Foundation",
-                "Charitable status applied for. A first paid post from September, if agreements and grants "
-                "cover it."),
+                # the step's budget (16 words): the full canon sentence is the January-to-March line below
+                "Charity registration applied for. A first paid post in autumn 2027 at the earliest, if funded."),
                ("2028 · Build", "Full care-visit circuits in Dublin, and our first annual report."),
                ("2029 · Widen",
                 "All four Dublin council areas and eight counties. A coordinator and our first impact report."),
@@ -734,10 +734,12 @@ ABOUT_T = dict(
         folds=[("2027, quarter by quarter", "Hide the quarters",
                 [("January to March.",
                   '<span class="sl">First participant meeting</span> '
-                  '<span class="sl">Loughlinstown class begins; Mulhuddart spring term</span> '
+                  '<span class="sl">Loughlinstown class begins; Mulhuddart winter term</span> '
                   '<span class="sl">Haegeum week, 14&ndash;21 February</span> '
                   '<span class="sl">Hope Concert, Mater Hospital</span> '
-                  '<span class="sl">Letters Ensemble spring concert</span>'),
+                  '<span class="sl">Letters Ensemble spring concert</span> '
+                  '<span class="sl">Charity registration applied for, once the company number and bank '
+                  'account are in place</span>'),
                  ("April to June.",
                   '<span class="sl">Talks through the year</span> '
                   '<span class="sl">Chamber Series; a Mater Hospital visit, May</span> '
@@ -745,8 +747,7 @@ ABOUT_T = dict(
                   '<span class="sl">Loughlinstown concert with the parish choir, June</span>'),
                  ("July to September.",
                   '<span class="sl">Inclusive Classrooms: a first term in one or two schools</span> '
-                  '<span class="sl">First Ceol le Chéile counties chosen</span> '
-                  '<span class="sl">Charitable status applied for</span>'),
+                  '<span class="sl">First Ceol le Chéile counties chosen</span>'),
                  ("October to December.",
                   '<span class="sl">Ceol le Chéile in its first four counties</span> '
                   '<span class="sl">Recitals by Hyelee Jung and Dr Soo-Jung Ann</span> '
@@ -913,7 +914,7 @@ GET_INVOLVED_T = dict(
           # the approved action (R8), as in the footer and on the home page: one line, like the others
           ("#invite", "Venues", "Invite us to play", "What it takes"),
           ("#play", "Artists", "Perform with us", "Example programmes"),
-          ("#board", "Volunteers", "Join the founding board", "The roles")],
+          ("#board", "Volunteers", "Join the board in 2027", "Two seats")],
     # the address and phone under each mail button
     alt=dict(or_write="Or write to", email=EMAIL, tel="+353 83 078 0635", tel_href="+353830780635"),
     invite=dict(
@@ -1028,27 +1029,28 @@ GET_INVOLVED_T = dict(
              "gifts or pledges. Gifts open only after charity registration.",
         href=_MAIL_INTEREST, btn="Register your interest",
         board_label="Help us build it",
-        # canon v2.0 0-4 no. 8 (request 20): three founding directors (chair, treasurer, secretary) in 2026,
-        # five in 2027 with the safeguarding and care seat and the community seat; unpaid; two to four hours a
+        # canon v2.2 0-5 no. 2 (request 23): three founding directors have agreed to serve in 2026 (those
+        # seats are not open; the chair is chosen at the first meeting in January 2027), five in 2027 with the safeguarding and care seat and the community seat; unpaid; two to four hours a
         # month (the Strategy 2027-2030). The seats are counted now that the canon counts them (R19 kept:
         # the drawing shows the five seats the sentence names). No candidate is ever named.
         board=dict(
-            h2="Join the founding board.",
-            lead="Three founding directors in 2026, then five in 2027: an <mark>independent, unpaid</mark> board.",
-            facts=[("Roles", "Chair, treasurer and secretary; from 2027, safeguarding and care, and community"),
+            h2="The board.",
+            lead="Three founding directors have agreed to serve, then five in 2027: an "
+                 "<mark>independent, unpaid</mark> board.",
+            facts=[("Roles", "Open in 2027: a safeguarding and care seat, and a community seat"),
                    # the Founding Board Invitation: "2 to 4 hours a month"; "Reasonable expenses are reimbursed"
                    ("Conditions", "Unpaid, two to four hours a month, with reasonable expenses")],
             # the same roles, one a seat at the drawn table (parts.table): the Strategy's five seats
-            roles=["Chair", "Treasurer", "Secretary", "Safeguarding and care", "Community"],
+            roles=["Founding director", "Founding director", "Founding director", "Safeguarding and care",
+                   "Community"],
             # what each seat asks, and when it is filled (the Strategy 2027-2030, page 21), folded
             needs=("What each role asks", "Hide",
-                   [("Chair, during 2026.", "Experience of leading a board, an arts organisation or a community body."),
-                    ("Treasurer, during 2026.", "Finance or accounting: budgets, accounts and controls."),
-                    ("Secretary, during 2026.", "Governance and company records: minutes, filings and policies."),
+                   [("Three founding directors, 2026.",
+                     "They have agreed to serve. The board chooses its chair at its first meeting in January 2027."),
                     ("Safeguarding and care, during 2027.",
                      "Experience in care, health, disability or education settings."),
                     ("Community, during 2027.", "Someone from the communities and parishes we serve.")]),
-            href=_MAIL_BOARD, btn="Ask about a role",
+            href=_MAIL_BOARD, btn="Ask about a 2027 seat",
         ),
     ),
 )
@@ -1119,11 +1121,11 @@ NEWS_T = dict(
              "First Prize, CHMHE Undergraduate Dissertation Competition 2025&ndash;26.",
              "about.html#founder",
              "About our founder"),
-            ("Board", "Autumn 2026",
-             "A founding board",
-             "We are looking for volunteers to serve on the first board.",
+            ("Board", "November 2026",
+             "Three founding directors",
+             "The company is to be formed in December 2026.",
              "get-involved.html#board",
-             "Board roles"),
+             "About the board"),
             ("Class", "Autumn 2026",
              "Community Recorder Ensemble Class",
              "Wednesday evenings, 7pm to 8pm, at Mulhuddart Community Centre.",
@@ -1285,8 +1287,8 @@ CONTACT_T = dict(
                 ("work", "Working with a company: Classical Music for Everyone", "A company or organisation: work with us",
                  ["Company or organisation and town", "What interests you", "Contact name and phone number"]),
                 ("artist", "CMFE Artist Services: expression of interest", "An artist: register interest", EOI_FIELDS),
-                ("board", "Founding board: Classical Music for Everyone", "The founding board",
-                 ["Which role interests you", "A few lines about you"]),
+                ("board", "The board: Classical Music for Everyone", "The board",
+                 ["Which 2027 seat interests you", "A few lines about you"]),
                 ("data", "Personal data request", "Your details: see, correct or delete",
                  ["Whether you want to see, correct or delete your details"]),
                 ("other", "Enquiry: Classical Music for Everyone", "Anything else", [])],
@@ -1315,11 +1317,11 @@ CONTACT_T = dict(
              ("Insurance", "Public liability insurance. We show the certificate on request."),
              # a signature: the name on its own line, then the role (R23)
              ("Who answers", '<span class="sl">Andrew Seohyeon Kim</span> '
-                             '<span class="sl">Founder and Artistic Director</span>')],
+                             '<span class="sl">Founder</span>')],
     privacy=dict(
         label="Privacy notice",
         h2="How we look after your details.",
-        intro="Last updated 2 November 2026.",
+        intro="Last updated 20 November 2026.",
         # what this website does not have, said once and plainly
         # the contact form is a mailto form: it sends nothing itself (2 Oct 2026)
         none=[("Forms", "One, and it only opens your email app"), ("Cookies", "None of ours"),

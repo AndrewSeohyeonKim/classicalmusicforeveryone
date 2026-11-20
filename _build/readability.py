@@ -338,15 +338,16 @@ def measure(text, lang):
 # the one other place "charity" may stand: when the site says gifts wait for registration
 # (canon v1.7, Charities Act 2009 s.41)
 # Request 20 (2 Nov 2026), each as narrow as its reason:
-#   "charitable status" / 「자선단체 지위」: the plan's 2027 stage, "charitable status applied for" (canon v2.0
-#     0-4 no. 7 and the Strategy 2027-2030, sent to sixteen bodies on 1 Nov). It names a step, not a status we hold.
+#   "charity registration" / 「자선단체 등록」: request 23 (canon v2.2 0-5 no. 5), the plan's 2027 step: the
+#     directors apply once the company number and bank account are in place. It names a step, not a status we
+#     hold. (It replaces request 20's "charitable status" / 「자선단체 지위」, which the site no longer says.)
 #   "2030 · Across Ireland" / 「2030년 · 아일랜드 전역」: the name of the 2030 stage (canon v2.0 0-4 no. 13), set as
 #     the stage's heading and said as a target in its line. The ban on describing today's reach stays.
 #   「아일랜드 전역의 모든 공동체」: the canon's Korean vision (0-4 no. 2), folded on About; the English says
 #     "every community on the island of Ireland", which no rule stops.
 #   "Music Together, in Every County": the canon's English gloss of Ceol le Chéile (0-4 no. 11), a strand's
 #     name on its first mention, not a claim about where we work.
-PERMITTED = ("after charity registration", "charitable status", "자선단체 지위",
+PERMITTED = ("after charity registration", "charity registration", "자선단체 등록",
              "2030 · Across Ireland", "2030년 · 아일랜드 전역", "아일랜드 전역의 모든 공동체",
              "Music Together, in Every County")
 

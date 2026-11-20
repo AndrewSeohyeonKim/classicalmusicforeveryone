@@ -63,9 +63,9 @@ PAGES = [
     ("get-involved.html",
      "Get involved · Classical Music for Everyone",
      "Four ways into community music in Dublin: join a programme, invite us to play, register interest "
-     "as an artist, or join the founding board.",
+     "as an artist, or join the board in 2027.",
      "함께하기 · Classical Music for Everyone",
-     "더블린의 공동체 음악에 함께하는 네 가지 길: 프로그램 참여, 음악회 초청, 예술가 참여 신청, 창립 이사회.",
+     "더블린의 공동체 음악에 함께하는 네 가지 길: 프로그램 참여, 음악회 초청, 예술가 참여 신청, 2027년 이사회.",
      en.GET_INVOLVED, ko.GET_INVOLVED),
 
     ("news.html",
@@ -319,8 +319,8 @@ def build_llms():
              "teaches adults to play together.", "",
              # request 20 (2 Nov 2026): the canon v2.0 (0-4) and the Strategy 2027-2030 (v7)
              "Started January 2024 in Dublin. Classical Music for Everyone is preparing to run as a "
-             "not-for-profit social enterprise from 2027, as a company limited by guarantee. Founder and "
-             "Artistic Director: Andrew Seohyeon Kim. His BMus dissertation won first prize in the CHMHE "
+             "not-for-profit social enterprise from 2027, as a company limited by guarantee. "
+             "Founder: Andrew Seohyeon Kim. His BMus dissertation won first prize in the CHMHE "
              "Undergraduate Dissertation Competition 2025–26.",
              "Mission: we bring live Classical Music to care settings, schools, parishes and community "
              "spaces, help people of any age and ability to learn and play together, and pay our musicians "
@@ -338,8 +338,8 @@ def build_llms():
              "a Chamber Series with Korean musicians who live in Dublin, new music for haegeum, uilleann pipes, "
              "clarinet and piano, the Loughlinstown Recorder Ensemble, Music in Dublin 15, and two recitals "
              "produced by CMFE Artist Services. Dates and places are plans and may change.",
-             "Plan: the company is to be formed in November–December 2026 with three founding directors, "
-             "and the board grows to five in 2027. Stages: 2027 · Foundation, 2028 · Build, 2029 · Widen, "
+             "Plan: the company is to be formed in December 2026. Three founding directors have agreed to "
+             "serve, and the board grows to five in 2027. Stages: 2027 · Foundation, 2028 · Build, 2029 · Widen, "
              "2030 · Across Ireland (a target).",
              "Now running: the Community Recorder Ensemble Class at Mulhuddart Community Centre, "
              "Dublin 15, Wednesday evenings 7pm to 8pm, autumn 2026.",

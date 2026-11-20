@@ -46,8 +46,9 @@ def font_links(lang, slug, r):
 # should see when it was last looked at). Change it by hand when the content
 # is reviewed, not on every rebuild.
 # request 20 (2 Nov 2026): the copy checked against the canon v2.0 and the Strategy 2027-2030 (v7)
-UPDATED = {"en": "2 November 2026", "ko": "2026년 11월 2일"}
-UPDATED_ISO = "2026-11-02"
+# request 23 (20 Nov 2026): the canon v2.2 (0-5): founder, December company, charity registration, the board
+UPDATED = {"en": "20 November 2026", "ko": "2026년 11월 20일"}
+UPDATED_ISO = "2026-11-20"
 
 
 def _parts_line(text):
@@ -120,7 +121,7 @@ STR = {
                     ("programmes.html", "Programmes"), ("get-involved.html", "Get involved"),
                     ("news.html", "News &amp; archive")],
         "f_links2": [("get-involved.html#invite", "Invite us to play"), ("get-involved.html#play", "Perform with us"),
-                     ("get-involved.html#board", "Founding board")]
+                     ("get-involved.html#board", "The board")]
                     + ([("get-involved.html#friends", "Friends"), ("get-involved.html#sponsor", "Sponsor a concert")]
                        if OPEN_GIVING else []),
     },
@@ -151,7 +152,7 @@ STR = {
                     ("programmes.html", "프로그램"), ("get-involved.html", "함께하기"),
                     ("news.html", "소식·기록")],
         "f_links2": [("get-involved.html#invite", "음악회 초청"), ("get-involved.html#play", "함께 연주하기"),
-                     ("get-involved.html#board", "창립 이사회")]
+                     ("get-involved.html#board", "이사회")]
                     + ([("get-involved.html#friends", "Friends"), ("get-involved.html#sponsor", "음악회 후원")]
                        if OPEN_GIVING else []),
     },
