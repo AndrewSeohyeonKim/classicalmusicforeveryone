@@ -604,7 +604,7 @@ ABOUT_T = dict(
         cap=("Clarinet", "Chapel, Tallaght University Hospital · August 2026 · photo: Tallaght University Hospital"),
         label="The founder",
         name='<span class="nm">Andrew Seohyeon Kim</span>',
-        role="Founder",
+        role="Founder and Artistic Director",
         line="A clarinettist and organist, in Dublin since 2022.",
         # request 20 (canon v2.0 0-4 no. 5 and the Strategy 2027-2030): his two parishes as Music Director;
         # the pilot as the Strategy cites his dissertation (nine sisters enrolled, so not "all seven")
@@ -667,7 +667,8 @@ ABOUT_T = dict(
                 "The members are the directors, one vote each. Directors are unpaid and give two to four hours "
                 "a month."),
                ("The founder.",
-                "Our founder prepares the programmes, plans and reports, and the board decides and signs."),
+                "Our Founder and Artistic Director prepares the programmes, plans and reports, and the board decides "
+                "and signs."),
                ("An advisory council.",
                 "Six people with music, care and community experience, meeting twice a year. A seat for a "
                 "participant is our goal for 2030."),
@@ -1317,7 +1318,7 @@ CONTACT_T = dict(
              ("Insurance", "Public liability insurance. We show the certificate on request."),
              # a signature: the name on its own line, then the role (R23)
              ("Who answers", '<span class="sl">Andrew Seohyeon Kim</span> '
-                             '<span class="sl">Founder</span>')],
+                             '<span class="sl">Founder and Artistic Director</span>')],
     privacy=dict(
         label="Privacy notice",
         h2="How we look after your details.",
