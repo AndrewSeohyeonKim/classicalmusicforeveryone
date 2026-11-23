@@ -543,6 +543,7 @@ ABOUT_T = dict(
         cap=("클라리넷", "Tallaght University Hospital 경당 · 2026년 8월 · 사진: Tallaght University Hospital"),
         label="창립자",
         name='<span class="nm">Andrew Seohyeon Kim</span><span class="sr-only">, </span><span class="founder-ko">김서현</span>',
+        # 창립 이사 서류팩 v1.1(2026-11-23)의 직함. 「자원봉사 · 무급」은 사이트에 쓰지 않는다
         role="창립자·예술감독",
         line="클라리넷·오르간 연주자, 2022년부터 더블린에서.",
         # 요청 20(정본 v2.0 0-4절 5번, 전략서 2027–2030): 음악감독인 두 본당, 전략서가 인용하는 졸업 연구(아홉 분이

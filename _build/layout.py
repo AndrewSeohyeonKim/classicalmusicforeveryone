@@ -46,7 +46,7 @@ def font_links(lang, slug, r):
 # should see when it was last looked at). Change it by hand when the content
 # is reviewed, not on every rebuild.
 # request 20 (2 Nov 2026): the copy checked against the canon v2.0 and the Strategy 2027-2030 (v7)
-# request 23 (20 Nov 2026): the canon v2.2 (0-5): founder, December company, charity registration, the board
+# request 23 (20 Nov 2026): the canon v2.2 (0-5): December company, charity registration, the board
 UPDATED = {"en": "20 November 2026", "ko": "2026년 11월 20일"}
 UPDATED_ISO = "2026-11-20"
 

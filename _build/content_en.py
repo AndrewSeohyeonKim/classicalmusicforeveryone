@@ -604,6 +604,7 @@ ABOUT_T = dict(
         cap=("Clarinet", "Chapel, Tallaght University Hospital · August 2026 · photo: Tallaght University Hospital"),
         label="The founder",
         name='<span class="nm">Andrew Seohyeon Kim</span>',
+        # the title as the founding directors' pack v1.1 (23 Nov 2026) has it; never "volunteer" on the site
         role="Founder and Artistic Director",
         line="A clarinettist and organist, in Dublin since 2022.",
         # request 20 (canon v2.0 0-4 no. 5 and the Strategy 2027-2030): his two parishes as Music Director;
