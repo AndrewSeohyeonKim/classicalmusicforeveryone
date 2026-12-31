@@ -263,7 +263,7 @@ PROGRAMMES_DATA = [
                     ("Reading from scratch",
                      "Notes and fingering, one at a time, with music we prepare for the class."),
                     ("Your own part",
-                     "The group plays in harmony. The term ends with <mark>a small concert</mark> of our own.")],
+                     "The group plays in harmony.")],
              expect_h2="Before your first class.",
              # Andrew, 6 Oct 2026: join during the term; step-free; he leads the class (reading music is
              # in the glance and the steps, the pilot in the video and the record)
@@ -313,7 +313,7 @@ PROGRAMMES_DATA = [
              ),
              record_h2="How the class came about.",
              record_lead="",
-             next="A second class at St Columbanus, Loughlinstown, from January. It ends in June with a concert "
+             next="A second class at St Columbanus, Loughlinstown. It ends in June with a concert "
                   "with the parish choir.",
              next_link=("news.html#preparing", "Projects in preparation"),
              join_h2="Join the class.",
@@ -827,7 +827,7 @@ PROGRAMMES_T = dict(
         pillar_lines=PILLAR_LINES,
         groups=[("learn", [
                     ("A second recorder class.",
-                     "From January 2027, a weekly class for adults at St Columbanus, Loughlinstown. It ends in "
+                     "In 2027, a weekly class for adults at St Columbanus, Loughlinstown. It ends in "
                      "June with a concert with the parish choir."),
                     ("Music for Inclusive Classrooms.",
                      "From September 2027, in one or two mainstream schools: music for pupils who learn "
@@ -847,7 +847,7 @@ PROGRAMMES_T = dict(
                      'Jung and pianist Dr Soo-Jung Ann. <a class="link" href="get-involved.html#play">Register '
                      "your interest</a> any time."),
                     ("The Channel.",
-                     "From January 2027, on Instagram and YouTube: weekly concert listings, a newsletter, a "
+                     "In 2027, on Instagram and YouTube: weekly concert listings, a newsletter, a "
                      "monthly magazine and learning videos.")])],
         link=("news.html#preparing", "Projects in preparation for 2027"),
     ),
@@ -866,7 +866,7 @@ PROGRAMMES_T = dict(
                       ("Recorder Class", "programmes/recorder-ensemble.html", None, "Start each week as a beginner."),
                       ("Inclusive Classrooms", None, "From September 2027", "A small group in school.")]),
                   ("Play", [
-                      ("Recorder Class", "programmes/recorder-ensemble.html", None, "Play in the ensemble and the term&rsquo;s concert."),
+                      ("Recorder Class", "programmes/recorder-ensemble.html", None, "Play in the ensemble."),
                       ("Letters Ensemble", "programmes/letters-ensemble.html", None, "Rehearse with the ensemble.")]),
                   ("Perform", [
                       ("Letters Ensemble", "programmes/letters-ensemble.html", None, "Concerts for parishes and venues."),
@@ -875,7 +875,7 @@ PROGRAMMES_T = dict(
                 "Care homes, hospitals and parishes often meet us at an Outreach Concert, then book a talk or "
                 "host a class."),
                ("Behind the scenes.", "CMFE Artist Services will plan and produce concerts for musicians and groups."),
-               ("Staying in touch.", "From January 2027, our channel on Instagram and YouTube points to the next concert.")],
+               ("Staying in touch.", "In 2027, our channel on Instagram and YouTube points to the next concert.")],
     ),
     # 2027, one dot for each talk, session, concert, visit or day (the Strategy's page 13): (name, pillar,
     # how many dots, what they are). No total: the Strategy's own total counts more than these rows.
@@ -1157,8 +1157,8 @@ NEWS_T = dict(
                 "piano.",
                 [("Heard", "First in Dublin, then in Korea"),
                  ("With", "Mark Redmond · Jieun Kim")]),
-               ("January to June 2027", "Loughlinstown Recorder Ensemble",
-                "A weekly class for adults from January, ending before summer in a concert.",
+               ("2027", "Loughlinstown Recorder Ensemble",
+                "A weekly class for adults, ending before summer in a concert.",
                 [("Where", "St Columbanus, Loughlinstown"),
                  ("With", "The parish of St Columbanus · The parish choir and a guest trio, at the concert")]),
                ("2027", "Music in Dublin 15",

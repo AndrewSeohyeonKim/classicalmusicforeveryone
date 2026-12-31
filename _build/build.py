@@ -331,7 +331,7 @@ def build_llms():
              "Planned for 2027: a second recorder class at St Columbanus, Loughlinstown; Music for Inclusive "
              "Classrooms, from September 2027; within Outreach Concerts, Hope Concerts in hospitals and care "
              "homes and Ceol le Chéile (Music Together, in Every County); CMFE Artist Services, which plans "
-             "and produces concerts for musicians and amateur groups; and The Channel, from January 2027, "
+             "and produces concerts for musicians and amateur groups; and The Channel, in 2027, "
              "with weekly concert listings, a newsletter and a monthly magazine. Musicians and artists from "
              "any field can register interest at any time.",
              "Projects in preparation for 2027 (on the News page): Two Traditions: A Haegeum Week in February, "

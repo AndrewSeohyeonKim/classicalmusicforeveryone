@@ -47,8 +47,9 @@ def font_links(lang, slug, r):
 # is reviewed, not on every rebuild.
 # request 20 (2 Nov 2026): the copy checked against the canon v2.0 and the Strategy 2027-2030 (v7)
 # request 23 (20 Nov 2026): the canon v2.2 (0-5): December company, charity registration, the board
-UPDATED = {"en": "20 November 2026", "ko": "2026년 11월 20일"}
-UPDATED_ISO = "2026-11-20"
+# request 24 (31 Dec 2026): the 2027 lines carry no start month; the end-of-term concert line is out
+UPDATED = {"en": "31 December 2026", "ko": "2026년 12월 31일"}
+UPDATED_ISO = "2026-12-31"
 
 
 def _parts_line(text):
